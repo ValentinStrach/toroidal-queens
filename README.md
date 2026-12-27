@@ -38,4 +38,4 @@ Lean 4.36.0, Mathlib v4.36.0. Axioms: propext, Classical.choice, Quot.sound (`la
 
 Valentin Strach directed the work and decided what to publish. Claude Opus 5.6 (Anthropic) found the argument and wrote the proofs, the programs, the Lean code and the texts. The case n = 23 and the method for p ≡ 3 (mod 4) are due to drdedge.
 
-An article in French, with an interactive board: [progresser-en-maths.com](https://progresser-en-maths.com/dames-echiquier-torique/). Licence: Apache 2.0.
+Archived version 1.0.0: [doi.org/10.5281/zenodo.25636309](https://doi.org/10.5281/zenodo.25636309). An article in French, with an interactive board: [progresser-en-maths.com](https://progresser-en-maths.com/dames-echiquier-torique/). Licence: Apache 2.0.

@@ -9,6 +9,7 @@ authors:
 date-released: 2026-12-25
 version: 1.0.0
 license: Apache-2.0
+doi: 10.5281/zenodo.25636309
 repository-code: "https://github.com/ValentinStrach/toroidal-queens"
 url: "https://progresser-en-maths.com/dames-echiquier-torique/"
 abstract: >-
