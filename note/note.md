@@ -1,6 +1,6 @@
 # Dominating queens on a toroidal chessboard of prime side
 
-Working note, 25 December 2026. Not peer reviewed; no external human review. Text, proofs, programs and Lean code written by Claude Opus 5.6 (Anthropic); direction by Valentin Strach.
+Working note, 25 December 2026; section 4 extended on 27 December 2026 (p = 59, 67 and 71). Not peer reviewed; no external human review. Text, proofs, programs and Lean code written by Claude Opus 5.6 (Anthropic); direction by Valentin Strach.
 
 ## 1. The problem and what was known
 
@@ -47,12 +47,19 @@ Suppose that h = (p − 1)/2 queens dominate. Multiplying F by monomials of degr
 
 A finite search finds no such pair (U, V) for p = 7, 19, 23, 31, 43 and 47. So (p − 1)/2 queens are not enough for these primes. With the placement of 16 queens in `code/check_placements.py`, γ(31) = 16.
 
-For p = 7, 19, 23 and 31 a second program, without reduction by symmetry, agrees. For p = 59 some pairs remain, and we do not know whether 29 queens are enough.
+For p = 7, 19, 23 and 31 a second program, without reduction by symmetry, agrees.
+
+*Added on 27 December 2026.* The search also finds no pair for p = 67 and 71, and `code/pairs_second.cpp`, a separate program, agrees for p = 23 to 71. For p = 59 two classes remain, each with one V:
+
+- U = {3, …, 17}, V = {14, …, 19} ∪ {21, …, 29};
+- U = {7, 8, 9} ∪ {11, …, 22}, V = {3, …, 17}.
+
+The map (x, y) ↦ (x − y, x + y) sends the second case to the first one. In the first case the occupied rows and columns are 0, ±1, ±2, ±18, …, ±29 and the occupied diagonals 0, ±1, …, ±13, ±20. The h queens have distinct rows, columns and diagonals. A queen with one coordinate in {0, ±1, ±2} and the other outside must be (0, ±20) or (±20, 0); one of each kind would then be needed, and two of their diagonals would coincide. So five queens have both coordinates in {0, ±1, ±2} and 24 have both in {18, …, 41}. Measure these 24 from the centre 59/2. All differences and sums of coordinates are then integers between −23 and 23, so the identity (x − y)² + (x + y)² = 2x² + 2y² can be summed over the integers: the left side is 4876 and the right side 4640. This is a contradiction, so 29 queens are not enough for p = 59.
 
 ## 5. Limits
 
 - Only Theorem 1 and Corollary 2 are formalised.
-- Prior work: on 25 December 2026 we searched Zenodo, DataCite, Hexagon, GitHub titles, OEIS and the web, and looked through references [1] to [3] for lower bounds. We found neither Theorem 1 nor the values for 29, 31 and 41. This does not prove that they are new, and we do not claim priority.
+- Prior work: on 25 December 2026 we searched Zenodo, DataCite, Hexagon, GitHub titles, OEIS and the web, and looked through references [1] to [3] for lower bounds. We found neither Theorem 1 nor the values for 29, 31 and 41 (searched again on 27 December 2026, with the same outcome). This does not prove that they are new, and we do not claim priority.
 - Open, to our knowledge: is γ(25) equal to 12 or 13?
 
 ## References

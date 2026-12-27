@@ -11,7 +11,7 @@ Not peer reviewed. No external human review, and no review of the Lean statement
 | γ(p) ≥ (p + 1)/2 for p prime, p ≡ 1 (mod 4) | short proof, Lean `lower_bound` | `note/note.md`, `ToroidalQueens/LowerBound.lean` |
 | γ(29) = 15 | Lean `gamma_29` | same |
 | γ(41) = 21 | Lean `gamma_41` | same |
-| (p − 1)/2 queens are not enough for p = 31, 43, 47; γ(31) = 16 | computation, by the method of drdedge; not in Lean | `note/note.md` section 4, `code/` |
+| (p − 1)/2 queens are not enough for p = 31, 43, 47, 59, 67, 71; γ(31) = 16 | computation, by the method of drdedge; not in Lean | `note/note.md` section 4, `code/` |
 
 **Not ours:** γ(23) = 12 was proved in Lean by drdedge ([Left to Solve, pull request 364462](https://github.com/lefttosolve2/open-math-agents/pull/364462), merged on 25 December 2026). This work started from reading that proof. It is neither used nor reproved here.
 
@@ -33,6 +33,8 @@ Lean 4.36.0, Mathlib v4.36.0. Axioms: propext, Classical.choice, Quot.sound (`la
 - `python3 code/check_placements.py`: checks the placements for n = 23, 25, 29, 31 and 41, square by square.
 - `python3 code/coefficients.py`: the coefficients modulo p used in the proof and in section 4 of the note.
 - `code/pairs.cpp` and `code/pairs.py`: two different programs for the finite search of section 4. Both cover p = 7, 19, 23 and 31; only the first one covers 43 and 47.
+- `code/pairs_all.cpp` and `code/pairs_second.cpp` (added on 27 December 2026, after version 1.0.0): the same search with every V listed, and a separate program without class representatives. They agree for p = 23 to 71; p = 59 leaves two classes, excluded by hand in the note.
+- `code/ranks_second.py`: a second program for the ranks modulo p used in section 4.
 
 ## Contributions
 
