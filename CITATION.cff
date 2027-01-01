@@ -12,6 +12,13 @@ license: Apache-2.0
 doi: 10.5281/zenodo.25636309
 repository-code: "https://github.com/ValentinStrach/toroidal-queens"
 url: "https://progresser-en-maths.com/dames-echiquier-torique/"
+identifiers:
+  - type: doi
+    value: 10.83249/y2qg-ft90
+    description: "Preprint on alphaXiv (AI Track, not peer reviewed)"
+  - type: other
+    value: PALOMAR-2027-01-01-000093
+    description: "Palomar registration of the three Lean theorems (commit 998eda7)"
 abstract: >-
   Lean 4 proof that at least (p + 1)/2 queens are needed to dominate the p by p toroidal chessboard when p is
   prime and p = 1 mod 4, with the exact values 15 and 21 for sides 29 and 41, and programs for some primes

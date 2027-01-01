@@ -4,6 +4,8 @@ Glue opposite edges of an n × n chessboard, so that rows, columns and diagonals
 
 **Theorem.** If p is prime and p ≡ 1 (mod 4), then γ(p) ≥ (p + 1)/2. In particular γ(29) = 15 and γ(41) = 21.
 
+The three Lean theorems are registered with Palomar ([PALOMAR-2027-01-01-000093](https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000093&version=1), commit 998eda7); this is a mechanical check, not a human review. Preprint: [alphaXiv 2612.toroidal-queens](https://www.alphaxiv.org/abs/2612.toroidal-queens) (DOI 10.83249/y2qg-ft90, AI Track, not peer reviewed).
+
 Not peer reviewed. No external human review, and no review of the Lean statements by a separate AI system so far. We found this bound and these values nowhere else, which does not prove that they are new.
 
 | Result | Support | Where |
@@ -15,7 +17,7 @@ Not peer reviewed. No external human review, and no review of the Lean statement
 
 **Not ours:** γ(23) = 12 was proved in Lean by drdedge ([Left to Solve, pull request 364462](https://github.com/lefttosolve2/open-math-agents/pull/364462), merged on 25 December 2026). This work started from reading that proof. It is neither used nor reproved here.
 
-**Open, to our knowledge:** is γ(25) equal to 12 or 13? A placement of 13 queens is in `code/check_placements.py`.
+**Open, to our knowledge:** can 12 queens cover the 25 × 25 torus? A placement of 13 queens is in `code/check_placements.py`.
 
 ## Build
 
